@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# NorthBuild: never commit data or secrets
+data/
+*.parquet
+*.csv
+*.duckdb
+.env
+*.pem
+terraform.tfstate*
+.terraform/
